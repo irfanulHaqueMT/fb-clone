@@ -802,3 +802,124 @@ header {
     cursor: pointer;
 }
 /* home right section style end here*/
+
+/* responsive */
+
+@media (max-width: 1200px) {
+    .home-left {
+        width: 25%;
+    }
+    .home-center {
+        width: 50%;
+    }
+    .home-right {
+        width: 23%;
+    }
+}
+
+
+@media (max-width: 992px) {
+
+    /* Hide left sidebar */
+    .home-left {
+        display: none;
+    }
+
+    /* Center section bigger */
+    .home-center {
+        width: 67%;
+    }
+
+    /* Right section slightly bigger */
+    .home-right {
+        width: 30%;
+    }
+
+    /* Header adjustments */
+    header {
+        height: 120px;
+    }
+
+    .search {
+        width: 50%;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* Hide right sidebar */
+    .home-right {
+        display: none;
+    }
+
+    /* Center full width */
+    .home-center {
+        width: 100%;
+    }
+
+    /* Hide search bar in header */
+    .search {
+        display: none;
+    }
+
+    /* Reduce spacing */
+    .icon-box1,
+    .icon-box2 {
+        padding: 0;
+        width: 45%;
+        justify-content: space-around;
+    }
+}
+
+@media (max-width: 576px) {
+
+    header {
+        height: 90px;
+    }
+
+    .header-container {
+        height: 70px;
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 45px;
+    }
+
+    /* Icons smaller */
+    .icon-box1 i,
+    .icon-box2 i {
+        font-size: 16px;
+        padding: 5px;
+    }
+
+    /* Story cards */
+    .stories-wrapper {
+        height: 140px;
+    }
+
+    .single-stories {
+        width: 19%;
+    }
+
+    /* Create Post */
+    .post-text input {
+        height: 70px;
+    }
+
+    /* Post images stack */
+    .post-images {
+        flex-direction: column;
+    }
+
+    .post-images1,
+    .post-images2 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .post-images2 img {
+        height: 220px;
+    }
+}
